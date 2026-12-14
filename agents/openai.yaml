@@ -1,0 +1,4 @@
+interface:
+  display_name: "视觉风格蒸馏器"
+  short_description: "从客户参考图提炼风格，先选原创母题、文案、构图和配色，再生成商业主视觉"
+  default_prompt: "用 $kv-style-distiller 根据上传的参考图设计一张同风格的原创活动主视觉，先给我选案。"
